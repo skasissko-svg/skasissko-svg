@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nature</title>
+
+  <style>
+    /* ===== RESET ===== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: sticky;
+      top: 0;
+      background: black;
+      padding: 15px;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      margin-right: 10px;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: white;
+      color: black;
+    }
+
+    /* ===== HERO ===== */
+    header.hero {
+      position: relative;
+      height: 650px;
+      background-image: url(../Images/meadow-5229169_1280.jpg);
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+    }
+
+    .hero h1 {
+      position: absolute;
+      top: 40%;
+      left: 10%;
+      color: white;
+      font-size: 3rem;
+      background: rgba(0,0,0,0.5);
+      padding: 15px 20px;
+      border-radius: 10px;
+    }
+
+    .hero img {
+      position: absolute;
+      width: 380px;
+      height: 340px;
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .hero img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .img1 { top: -50px; right: 220px; }
+    .img2 { top: 160px; right: -40px; }
+    .img3 { top: 160px; right: 420px; }
+    .img4 { bottom: -100px; right: 220px; }
+
+    /* ===== CONTAINER ===== */
+    .container {
+      width: 90%;
+      margin: 60px auto;
+    }
+
+    /* ===== CARDS ===== */
+    .row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .col {
+      flex: 1;
+    }
+
+    article.card {
+      border-radius: 8px;
+      background: white;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    article.card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card span {
+      position: absolute;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      padding: 5px 8px;
+      font-size: 0.8rem;
+      margin: 10px;
+      border-radius: 5px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+      height: 300px;
+      overflow: auto;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    /* ===== INFO SECTION ===== */
+    section.info {
+      text-align: center;
+      margin-top: 80px;
+    }
+
+    section.info h2 {
+      margin-bottom: 15px;
+    }
+
+    section.info p {
+      max-width: 700px;
+      margin: auto;
+      color: #444;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .row {
+        flex-wrap: wrap;
+      }
+      .col {
+        flex: 1 1 50%;
+      }
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .col {
+        flex: 1 1 100%;
+      }
+      .hero h1 {
+        font-size: 2rem;
+        left: 5%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="active">Home</a>
+    <a href="#">About</a>
+    <a href="#">Privacy</a>
+    <a href="#">Terms</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>Nature</h1>
+    <img src="../Images/green-longhorn-beetle-7353749_1920.jpg" class="img1" alt="">
+    <img src="../Images/honey-bee-8233430_1280.jpg" class="img2" alt="">
+    <img src="../Images/japanese-camellia-5031507_1280.jpg" class="img3" alt="">
+    <img src="../Images/monarch-9798383_1280.jpg" class="img4" alt="">
+  </header>
+
+  <!-- CARDS -->
+  <div class="container">
+    <div class="row">
+
+      <div class="col">
+        <article class="card">
+          <span>Japanese Camellia</span>
+          <img src="../Images/camellia-4157941_1280.jpg">
+          <div class="card-content">
+            <h3>Camellia</h3>
+            <p>The Japanese camellia is a flowering plant admired for its glossy leaves and elegant blooms. It symbolizes admiration, perfection, and longevity.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card">
+          <span>Monarch Butterfly</span>
+          <img src="../Images/monarch-butterfly-8137642_1280.png">
+          <div class="card-content">
+            <h3>Monarch</h3>
+            <p>The monarch butterfly is known for its orange and black wings and long-distance migration. It plays an important role in pollination.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card">
+          <span>Purple Coneflower</span>
+          <img src="../Images/purple-coneflower-8096813_1280.jpg">
+          <div class="card-content">
+            <h3>Coneflower</h3>
+            <p>Coneflowers are hardy plants with a raised cone center. They attract bees and butterflies and are easy to grow.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="col">
+        <article class="card">
+          <span>Longhorn Beetle</span>
+          <img src="../Images/beetle-7487834_1280.jpg">
+          <div class="card-content">
+            <h3>Longhorn Beetle</h3>
+            <p>Longhorn beetles are known for their long antennae. They help decompose dead wood and recycle nutrients.</p>
+          </div>
+        </article>
+      </div>
+
+    </div>
+
+    <!-- EXTRA SECTION -->
+    <section class="info">
+      <h2>Why Nature Matters</h2>
+      <p>
+        Nature supports ecosystems, biodiversity, and human life. Protecting plants
+        and insects helps maintain balance and ensures a healthy planet for future generations.
+      </p>
+    </section>
+  </div>
+
+</body>
+</html>

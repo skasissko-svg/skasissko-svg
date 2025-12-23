@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card with Position properties</title>
+    <style>
+        *{
+    box-sizing: border-box;
+}
+ 
+.container {
+    width: 85%;
+    margin: auto;
+    background-color: lightblue;
+}
+ 
+.row {
+    width: 100%;
+}
+ 
+.col {
+    float: left;
+    width: 25%;
+    padding: 10px;
+}
+ 
+.card {
+    position:relative;
+    border: 2px solid rgb(150, 142, 142);
+}
+.card>img{
+    width: 100%;
+    height: 200px;
+}
+span{
+    position: absolute;
+    top: 15px; left: 15px;
+    font-size: 0.7rem;
+    padding: 3px;
+    background-color: rgba(162, 191, 216, 0.986)
+}
+ 
+    </style>
+</head>
+<body>
+<div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="card">
+                <span>Japan</span>
+                    <img src="../Images/Dumbass.PNG" alt="">
+                <h3>Technology in Japan</h3>
+                <p>
+                    Japan remains a global tech leader, especially in robotics, automotive (Toyota),
+                    electronics (Sony, Nintendo), and advanced materials, driving innovation through strong R&D,
+                    but faces challenges adapting to software-focused models, even as it pioneers AI, space tech
+                    (asteroid sample return), and practical robotics for an aging population, blending high-tech
+                    with unique cultural solutions like tactile paving (QR codes) and automated convenience.  
+                </p>
+                </div>
+            </div>
+           
+            <div class="col">
+                <div class="card">
+                    <span>United Kingdom</span>
+                    <img src="c:\Users\User\OneDrive\Desktop\HTML and CSS\UK.jpg" alt="">
+                 <h3>Technology in Japan</h3>
+                <p>
+                    Japan remains a global tech leader, especially in robotics, automotive (Toyota),
+                    electronics (Sony, Nintendo), and advanced materials, driving innovation through strong R&D,
+                    but faces challenges adapting to software-focused models, even as it pioneers AI, space tech
+                    (asteroid sample return), and practical robotics for an aging population, blending high-tech
+                    with unique cultural solutions like tactile paving (QR codes) and automated convenience.  
+                </p>
+                </div>
+            </div>
+           
+            <div class="col">
+                <div class="card">
+                    <span>United Kingdom</span>
+                    <img src="../Images/UK.jpg" alt="">
+                    <h3>Technology in the United Kingdom</h3>
+                    <p>
+                        The United Kingdom is strong in fintech, aerospace, and research institutions,
+                        with vibrant startups and established firms advancing AI, software, and engineering.
+                    </p>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <span>United Kingdom</span>
+                    <img src="../Images/UK.jpg" alt="">
+                 <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Libero perspiciatis laudantium odio consectetur quasi. Debitis dolorum voluptatum repellendus magnam at eum repellat? Expedita autem culpa blanditiis, error perspiciatis enim voluptatem!Lorem</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

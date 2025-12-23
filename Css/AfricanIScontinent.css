@@ -1,0 +1,29 @@
+.outer-box{
+    border : 14px solid black;
+    background-color: rgb(255, 255, 255);
+    width: 75%;
+    height: 500px;
+    margin: auto;
+}
+.outer-box h2{
+  margin-left: 30px;
+  font-size: 35px;
+  font-weight: bold;
+}
+.outer-box p{
+  margin-left: 30px;
+  font-size: 20px;
+}
+.inner-box{
+    border: solid green 20px;
+    background-color: rgb(173, 173, 173);
+    width: 40%;
+    height: 250px;
+    margin-left: 30px;
+}
+.inner-box p{
+    text-align: center;
+    font-size: 18px;
+    padding: 30px;
+    margin: auto;
+}

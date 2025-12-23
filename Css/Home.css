@@ -1,0 +1,105 @@
+*{
+    box-sizing: border-box;
+}
+.container-fluid{
+    width: 100;
+    height: 500px;
+    background-image: url(../Images/Horserace2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center left;}
+.horse{
+    text-align: center;
+    padding-top: 90px;
+    color: white;
+}
+.trans-box>h1, .trans-box>p{
+    text-align: center;
+    color: white;
+    font-size: 20px;  
+    color: black;
+}
+.trans-box h1{
+    font-size: 40px;
+}
+.horse>h1{
+    font-size: 40px;
+}
+.horse>p{
+    font-size: 20px;   
+   
+}
+.clearfix::after{
+    clear: both;
+    content: "";
+    display: block;
+}
+.links>a{
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    font-size: large;
+    text-decoration: none;
+}
+.links{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 70px;
+}
+.links>a:hover{
+    background-color: black;
+    color: white;
+    transition:1s;
+}
+.container{
+    width: 85%;
+    margin: auto;
+}
+.row{
+    width: 100%;
+}
+.c-4{
+    width: 33.33%;
+    float: left;
+    padding: 20px;
+}
+.clearfix::after{
+    clear: both;
+    content: "";
+    display: block;
+}
+.card{
+    height: 300px;
+    border: 2px solid rgb(0, 0, 0);
+    color: white;
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+#race1{
+    background-image: url(../Images/This\ may\ contain_\ a\ person\ skating\ on\ an\ ice\ rink\ in\ front\ of\ a\ circular\ light\ that\ is\ reflecting\ off\ the\ snow.jfif);
+}
+#race2{
+    background-image: url(../Images/This\ may\ contain_\ a\ person\ riding\ on\ the\ back\ of\ a\ horse\ in\ front\ of\ an\ orange\ sky\ at\ sunset.jfif);
+}
+#race3{
+    background-image: url(../Images/This\ may\ contain_\ a\ man\ swinging\ a\ golf\ club\ at\ the\ top\ of\ a\ hill\ in\ black\ and\ white.jfif);
+}
+.bg-container{
+    width: 85%; 
+    margin-left:7.5% ;
+    margin-right:7.5% ;
+    margin-top: 30px;
+    height: 500px;
+    background: lightblue url(../Images/This\ may\ contain_\ the\ jockey\ is\ riding\ his\ horse\ down\ the\ track\ with\ motion\ blurry\ in\ the\ background.jfif);
+    background-size:cover ;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 120px 200px;
+}
+.trans-box{
+    border: solid 2px cyan;
+    background-color: rgb(255, 255, 255, 0.5);
+}

@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+    width: 85%;;
+    margin: auto;
+    
+}
+.row{
+    width: 100%;
+}
+.c{
+    width: 20%;
+    float:left;
+    padding: 10px;
+}
+.card{
+    position: relative;
+    border: 2px solid rgb(250, 250, 250);
+    box-shadow: 2px 3px 4px rgb(197, 196, 196);
+}
+.overflow{
+    height: 200px;
+    overflow: auto;
+}
+.card>#card1{
+    width: 100%;
+    height: 160px;
+}
+span{
+    position: absolute;
+    top: 10px; left: 5px;
+    font-size: 0.75rem;
+    padding: 3px;
+    color: white;
+    background-color: rgb(0, 0, 0, 0.5);
+}
+.card>.overflow h3, .card>.overflow p{
+    padding-right: 10px;
+    padding-left: 10px;
+}
+.n{
+    position: sticky; top: 0px; left: 0px;
+    width: 100%;
+    background-color: rgba(217, 211, 128, 0.8);
+    padding: 2px;
+    z-index: 1000;
+
+}
+.n ul {
+ list-style: none;
+}
+.n li {
+    display: inline-block;
+    margin-right: 20px;
+}
+.n a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.n a:hover {
+    color: black;
+}
+.n .active {
+    color: black;
+}
+.gooner img{
+    width: 10%;
+}

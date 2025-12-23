@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+}
+  .container-fluid{  
+    width:   100%l;
+    height:  500px;
+    background-image: url("../Images/Horserace2.jpg");
+    background-size: cover;
+    background-position: center right;
+  }
+  .hero{
+    padding-top: 90px;
+    text-align: center;
+  }
+  h1,p{
+    color:rgb(255, 255, 255)
+  }
+  .hero>h1{
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 45;
+  }
+  .hero>p{
+    font-size: 28px;
+    color: white;
+  }

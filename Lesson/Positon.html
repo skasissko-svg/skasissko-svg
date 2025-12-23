@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Example</title>
+
+<style>
+    .parentSt {
+        position: static;
+        width: 300px;
+        height: 200px;
+        border: 2px solid red;
+    }
+
+    .parentRel {
+        position: relative;
+        width: 300px;
+        height: 200px;
+        border: 2px solid red;
+        margin-top: 40px;
+    }
+
+    .childAbs {
+        position: absolute;
+        bottom: 30px;
+        left: 30px;
+        padding: 10px;
+        border: 2px solid darkblue;
+        background: white;
+    }
+</style>
+
+</head>
+<body>
+
+    <div class="parentSt">
+        This is container with position: <b>Static</b>
+        <div class="childAbs">
+            This is child with position: <b>absolute</b>, parent: static
+        </div>
+    </div>
+
+    <div class="parentRel">
+        This is container with position: <b>Relative</b>
+        <div class="childAbs">
+            This is child with position: <b>absolute</b> parent: relative
+        </div>
+    </div>
+
+</body>
+</html>

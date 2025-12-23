@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .beach_box1{
+            width: 80%; margin: auto;
+            border: 2px solid black;
+            height: 300px;
+            margin-bottom: 30px;
+            padding: 10px;
+        }
+        #Cat_1{
+            float: left;
+            width: 400px;
+            margin-right: 20px;
+        }
+       .clearfix::after{
+        clear: left;
+        content: "";
+        display: block;
+       }
+       #Cat_2{
+        float: right;
+        width: 400px;
+        margin-left: 20px;
+       }
+    </style>
+</head>
+<body>
+    <div class="beach_box1 clearfix" >
+        <img src="../Images/Dumbass.PNG" alt="" id="Cat_1" class="clearfix">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempore aliquid eveniet veritatis asperiores consequuntur dignissimos id explicabo non, qui architecto accusantium iure ratione porro, quisquam voluptas soluta unde, laborum vel.</p>
+    </div>
+    <div class="beach_box1">
+        <img src="../Images/Dumbass.PNG" alt="" id="Cat_2" class="clearfix">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tempore aliquid eveniet veritatis asperiores consequuntur dignissimos id explicabo non, qui architecto accusantium iure ratione porro, quisquam voluptas soluta unde, laborum vel.</p>
+    </div>
+</body>
+</html>

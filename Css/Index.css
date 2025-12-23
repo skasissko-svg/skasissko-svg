@@ -1,0 +1,114 @@
+.nav {
+    width: 100%;
+    background-color: red;
+    padding: 2px;
+    box-sizing: border-box;
+}
+.nav ul {
+ list-style: none;
+}
+.nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+.nav a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+.nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    box-sizing: border-box;
+}
+.row {
+    width: 100%;
+}
+.clearfix::after {
+    clear: both;
+    content: "";
+    display: block;
+}
+.c {
+    float: left;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.c-6 {
+    width: 50%;
+}
+.c-4 {
+    width: 33.3%;
+}
+
+#man {
+    width: 85%;
+    display: block;
+    margin: auto;
+    border-radius: 5px;
+}
+img {
+    border-radius: 5px;
+    width: 50%;
+    float: left;
+    margin-right: 30px;
+}
+
+#mandalay {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+#mandalay:hover {
+    background-color: white;
+    padding: 2px 5px;
+    border-radius: 5px;
+}
+
+.footer {
+    width: 100%;
+    background-color: grey;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.f {
+    text-align: center;
+}
+
+.container2 {
+    width: 100%;
+    text-align: center;
+}
+.container2 img {
+    width: 25%;
+}
+
+.container3 {
+    width: 85%;
+    margin: auto;
+}
+
+#hohorse {
+    display: block;
+    margin:auto;  
+    width: 50%;    
+    float: none;
+}
+.text-box1{
+overflow: auto;
+height: 300px;
+scrollbar-width: thin;
+scrollbar-color: rgb(211, 245, 168) green;
+}
